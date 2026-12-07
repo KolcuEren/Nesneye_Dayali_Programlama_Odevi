@@ -40,7 +40,7 @@ namespace Ndp_Odev_1_2025
                string.IsNullOrWhiteSpace(fiyati_text_box.Text) ||
                string.IsNullOrWhiteSpace(kdv_text_box.Text) ||
                string.IsNullOrWhiteSpace(kalori_text_box.Text) ||
-               yiyecek_sec_combo_box.SelectedIndex == -1) 
+               yiyecek_sec_combo_box.SelectedIndex == -1)
             {
                 MessageBox.Show("Lütfen tüm alanlarý doldurun!");
                 return;
@@ -72,7 +72,7 @@ namespace Ndp_Odev_1_2025
 
                 if (toplamTutar >= 0 && toplamTutar <= istenilenTutar && toplamKalori >= 0 && toplamKalori <= istenilenKalori)
                 {
-                                        tutar_text_box.Text = $"Tutar: {toplamTutar} TL";
+                    tutar_text_box.Text = $"Tutar: {toplamTutar} TL";
                     MessageBox.Show("Menü kabul edildi!\n" +
                                     $"Toplam Tutar: {toplamTutar} TL\n" +
                                     $"Toplam Kalori: {toplamKalori}");
@@ -92,7 +92,7 @@ namespace Ndp_Odev_1_2025
 
         private void ListeyiGuncelle()
         {
-            
+
             adi_text_box.Clear();
             cinsi_text_box.Clear();
             fiyati_text_box.Clear();
@@ -147,12 +147,12 @@ namespace Ndp_Odev_1_2025
         {
             if (!char.IsControl(e.KeyChar) && !char.IsLetter(e.KeyChar) && e.KeyChar != ' ')
             {
-                e.Handled = true; 
+                e.Handled = true;
                 MessageBox.Show("Bu alana sadece harf girebilirsiniz!", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
-        
+
         private void SayiKontrol(object sender, KeyPressEventArgs e)
         {
             if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar) && e.KeyChar != ',')
@@ -161,5 +161,6 @@ namespace Ndp_Odev_1_2025
                 MessageBox.Show("Bu alana sadece sayý girebilirsiniz!", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
+
     }
 }

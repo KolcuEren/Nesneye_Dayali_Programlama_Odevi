@@ -153,6 +153,7 @@
             kalori_text_box.Name = "kalori_text_box";
             kalori_text_box.Size = new Size(151, 27);
             kalori_text_box.TabIndex = 11;
+            kalori_text_box.TextChanged += kalori_text_box_TextChanged;
             kalori_text_box.KeyPress += SayiKontrol;
             // 
             // siparis_menusu
